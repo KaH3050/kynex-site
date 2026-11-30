@@ -504,6 +504,19 @@ canvas.rain{position:absolute;inset:0;width:100%;height:100%;display:block}
 .gtx{display:flex;flex-direction:column;gap:2px;min-width:0}
 .gtx b{font-family:var(--font-head);font-weight:600;font-size:16px;color:#fff}
 .gtx span{font-size:13px;color:var(--muted)}
+/* ---------- OFERTA: JÁ TEM SITE? ---------- */
+.redo{position:relative;margin-top:20px;display:flex;align-items:center;gap:22px;padding:22px 24px;border-radius:16px;border:1px solid rgba(252,115,77,.35);
+  background:linear-gradient(100deg,rgba(252,115,77,.12),rgba(2,151,222,.06) 70%),rgba(9,19,27,.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.redo-ic{flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:14px;color:var(--orange);background:rgba(252,115,77,.12);box-shadow:0 0 24px -6px rgba(252,115,77,.7)}
+.redo-tx{flex:1 1 auto;min-width:0}
+.redo-tag{display:inline-block;padding:3px 9px;border-radius:999px;background:var(--orange);color:var(--bg);font-family:var(--font-display);font-size:10px;letter-spacing:.08em}
+.redo h3{margin:8px 0 4px;font-family:var(--font-head);font-weight:600;font-size:20px;line-height:1.25;color:#fff;text-wrap:balance}
+.redo p{margin:0;font-size:14px;color:var(--muted);max-width:620px}
+.redo-btn{flex:0 0 auto;padding:0 20px;background:var(--orange);border-color:var(--orange);color:var(--bg);white-space:nowrap}
+.redo-btn:hover{background:var(--orange-hi);border-color:var(--orange-hi);color:var(--bg);box-shadow:0 10px 30px -8px rgba(252,115,77,.8)}
+@media (max-width:819px){.redo{flex-direction:column;align-items:flex-start;gap:14px;padding:20px}.redo-btn{width:100%;white-space:normal}}
+.bd-have{margin-top:14px;width:100%;justify-content:flex-start}
+.bd-have small{margin-left:auto;color:var(--orange);font-weight:600}
 @media (max-width:980px){.guar{grid-template-columns:repeat(2,minmax(0,1fr))}.guar li:nth-child(3){border-left:0}.guar li:nth-child(n+3){border-top:1px solid var(--line)}}
 @media (max-width:480px){.guar{grid-template-columns:minmax(0,1fr)}.guar li{border-left:0}.guar li+li{border-top:1px solid var(--line)}}
 
@@ -982,6 +995,15 @@ html{background:var(--bg)}
       </div>
     </div>
     <ul class="guar reveal" data-i18n-aria="g_a" aria-label="Garantias"><li><span class="gic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v10H3z"/><path d="M3 10h18"/><path d="M7 14h3"/></svg></span><span class="gtx"><b data-i18n="g1t">50% para começar</b><span data-i18n="g1d">e 50% na entrega</span></span></li><li><span class="gic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><span class="gtx"><b data-i18n="g2t">Preço fechado</b><span data-i18n="g2d">definido na proposta</span></span></li><li><span class="gic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/></svg></span><span class="gtx"><b data-i18n="g3t">Ajustes inclusos</b><span data-i18n="g3d">1 rodada grátis</span></span></li><li><span class="gic"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8.5 13.5a4 4 0 0 0 7 0"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></span><span class="gtx"><b data-i18n="g4t">30 dias de suporte</b><span data-i18n="g4d">grátis após a entrega</span></span></li></ul>
+    <div class="redo reveal">
+      <span class="redo-ic" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/></svg></span>
+      <div class="redo-tx">
+        <span class="redo-tag" data-i18n="rd_tag">15% OFF</span>
+        <h3 data-i18n="rd_h">Já tem um site? Ganhe 15% de desconto para renovar</h3>
+        <p data-i18n="rd_p">Mande o link do seu site atual e a gente faz uma análise grátis (velocidade, celular e Google). Depois, você ganha 15% de desconto no site novo.</p>
+      </div>
+      <a class="cardbtn wa redo-btn" id="rdWa" target="_blank" rel="noopener" href="#"></a>
+    </div>
     <div class="how" id="como-funciona">
       <div class="hhead reveal">
         <div class="eyebrow" style="color:var(--orange)" data-i18n="h_eye">Como funciona</div>
@@ -1042,6 +1064,7 @@ html{background:var(--bg)}
           <span data-i18n="bd_pages">Páginas extras</span>
           <div class="bd-stepper"><button type="button" id="bdpgMinus" data-i18n-aria="bd_minus" aria-label="Menos uma página">−</button><output id="bdpgOut" aria-live="polite">0</output><button type="button" id="bdpgPlus" data-i18n-aria="bd_plus" aria-label="Mais uma página">+</button></div>
         </div>
+        <button type="button" class="bd-chip bd-have" id="bdhave" aria-pressed="false"><span class="bd-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span data-i18n="bd_have">Já tenho um site</span><small>−15%</small></button>
       </section>
     </div>
 
@@ -1357,6 +1380,8 @@ html{background:var(--bg)}
   Object.assign(I18N.pt,{h_eye:'Como funciona',h_h:'Do primeiro contato ao site no ar',s1t:'Conversa',s1w:'Dia 1',s1d:'Você conta sobre o seu negócio pelo WhatsApp ou e-mail, e a gente entende o que o site precisa ter.',s2t:'Proposta',s2w:'Dia 1–2',s2d:'Você recebe uma proposta com o plano, o preço e o prazo, sem surpresas.',s3t:'Construção',s3w:'1 semana',s3d:'Montamos o seu site com 1 rodada de ajustes grátis. Lojas virtuais levam de 15 a 20 dias.',s4t:'No ar',s4w:'Entrega',s4d:'Seu site vai ao ar com domínio e hospedagem inclusos, e 30 dias de suporte grátis.'});
   Object.assign(I18N.en,{m_tag:'Once your free support ends',m_h:'Maintenance plan',m_p:'Keep your site updated, secure and online, hassle-free.',m1:'Text and photo updates',m2:'Backups and site security',m3:'Small layout tweaks',m4:'Domain and hosting kept active',m_price:'Custom quote',m_note:'Priced for your site · optional'});
   Object.assign(I18N.pt,{m_tag:'Depois dos 30 dias grátis',m_h:'Plano de manutenção',m_p:'Seu site sempre atualizado, seguro e no ar, sem você se preocupar.',m1:'Atualizações de texto e fotos',m2:'Backup e segurança do site',m3:'Pequenos ajustes de layout',m4:'Domínio e hospedagem sempre ativos',m_price:'Sob medida',m_note:'Valor de acordo com o seu site · opcional'});
+  Object.assign(I18N.en,{rd_tag:'15% OFF',rd_h:'Already have a website? Get 15% off your redesign',rd_p:'Send us a link to your current site and we\'ll review it for free: speed, mobile and Google. Then you get 15% off your new site.',bd_have:'I already have a website'});
+  Object.assign(I18N.pt,{rd_tag:'15% OFF',rd_h:'Já tem um site? Ganhe 15% de desconto para renovar',rd_p:'Mande o link do seu site atual e a gente faz uma análise grátis (velocidade, celular e Google). Depois, você ganha 15% de desconto no site novo.',bd_have:'Já tenho um site'});
   Object.assign(I18N.en,{g_a:'Our guarantees',g1t:'50% to start',g1d:'50% on launch',g2t:'Fixed price',g2d:'set in your proposal',g3t:'Revisions included',g3d:'1 free round',g4t:'30 days of support',g4d:'free after launch'});
   Object.assign(I18N.pt,{g_a:'Garantias',g1t:'50% para começar',g1d:'e 50% na entrega',g2t:'Preço fechado',g2d:'definido na proposta',g3t:'Ajustes inclusos',g3d:'1 rodada grátis',g4t:'30 dias de suporte',g4d:'grátis após a entrega'});
   Object.assign(I18N.en,{"bd_eye": "Build your site", "bd_h": "Build your site and see the price instantly", "bd_sub": "Pick a type of site, choose what you need and send your request straight to WhatsApp.", "bd_s1": "What kind of site?", "bd_s2": "What do you want to include?", "bd_pages": "Extra pages", "bd_minus": "One page less", "bd_plus": "One more page", "bd_prev": "PREVIEW", "bd_seo1": "Your Business · Official site", "bd_seo2": "Shows up on Google when people search for what you do", "bd_est": "Estimate", "bd_send": "Send request on WhatsApp", "bd_note": "Your final price comes in the proposal, no surprises.", "bd_talk": "This is just a starting point. We'll talk it through together and find what fits your budget."});Object.assign(I18N.pt,{"bd_eye": "Monte o seu site", "bd_h": "Monte o seu site e veja o preço na hora", "bd_sub": "Escolha o tipo de site, marque o que você precisa e mande o pedido direto pelo WhatsApp.", "bd_s1": "Que tipo de site?", "bd_s2": "O que você quer incluir?", "bd_pages": "Páginas extras", "bd_minus": "Menos uma página", "bd_plus": "Mais uma página", "bd_prev": "PRÉVIA", "bd_seo1": "Seu Negócio · Site oficial", "bd_seo2": "Aparece no Google para quem procura o seu serviço", "bd_est": "Estimativa", "bd_send": "Enviar pedido pelo WhatsApp", "bd_note": "O preço final vem na proposta, sem surpresas.", "bd_talk": "Esse valor é só um ponto de partida. A gente conversa com calma e encontra juntos o que cabe no seu orçamento."});
@@ -1384,6 +1409,8 @@ html{background:var(--bg)}
     $('#fmOl').href='https://outlook.live.com/mail/0/deeplink/compose?to='+encodeURIComponent(KX_MAIL)+'&subject='+encodeURIComponent(fsj)+'&body='+encodeURIComponent(fbd);
     $('#mWa').href=waLink(lang==='pt'?'Olá, KYNEX! Quero saber mais sobre o plano de manutenção.':'Hi KYNEX! I\'d like to know more about the maintenance plan.');
     $('#mWa').innerHTML=ICON_CHAT+(lang==='pt'?'Quero o plano':'Get the plan');
+    $('#rdWa').href=waLink(lang==='pt'?'Olá, KYNEX! Já tenho um site e quero a análise grátis e os 15% de desconto para renovar.\n\nMeu site atual: ':'Hi KYNEX! I already have a website and I\'d like the free review and 15% off a redesign.\n\nMy current site: ');
+    $('#rdWa').innerHTML=ICON_CHAT+(lang==='pt'?'Quero minha análise grátis':'Get my free review');
     var sj=lang==='pt'?'Pedido de orçamento':'Quote request', bd=msg+(lang==='pt'?'\n\nMeu negócio: \nO que preciso no site: \nPrazo ideal: ':'\n\nAbout my business: \nWhat I need: \nIdeal timeline: ');
     $('#cEm').href=mailLink(sj,bd); $('#cEm').dataset.subj=encodeURIComponent(sj); $('#cEm').dataset.body=encodeURIComponent(bd);
   }
@@ -1689,7 +1716,10 @@ html{background:var(--bg)}
   function total(){
     var t=TYPES.filter(function(x){return x.id===st.type;})[0],lo=t.base[0],hi=t.base[1];
     EXTRAS.forEach(function(e){if(st.ex[e.id]&&allowed(e)){lo+=e.p[0];hi+=e.p[1];}});
-    lo+=PAGE[0]*st.pages;hi+=PAGE[1]*st.pages;return [lo,hi];
+    lo+=PAGE[0]*st.pages;hi+=PAGE[1]*st.pages;
+    /* quem já tem site ganha 15% para renovar (arredonda para múltiplo de 5) */
+    if(st.have){lo=Math.round(lo*.85/5)*5;hi=Math.round(hi*.85/5)*5;}
+    return [lo,hi];
   }
   function countTo(to){
     var from=shown||to,t0=performance.now(),D=(reduced||!shown)?0:600,el=$('bdamt');shown=to;
@@ -1705,7 +1735,7 @@ html{background:var(--bg)}
   function render(){
     var t=TYPES.filter(function(x){return x.id===st.type;})[0],pt=L()==='pt';
     document.querySelectorAll('#monte .bd-type').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===st.type);});
-    document.querySelectorAll('#monte .bd-chip').forEach(function(b){
+    document.querySelectorAll('#monte .bd-chip[data-e]').forEach(function(b){
       var e=EXTRAS.filter(function(x){return x.id===b.dataset.e;})[0];
       b.hidden=!allowed(e);b.setAttribute('aria-pressed',!!st.ex[e.id]&&allowed(e));
     });
@@ -1726,15 +1756,19 @@ html{background:var(--bg)}
     var items=[T(t.n)];
     EXTRAS.forEach(function(e){if(st.ex[e.id]&&allowed(e))items.push(T(e.n));});
     if(st.pages)items.push(pt?(st.pages+(st.pages>1?' páginas extras':' página extra')):(st.pages+(st.pages>1?' extra pages':' extra page')));
+    $('bdhave').setAttribute('aria-pressed',!!st.have);
+    if(st.have)items.push(pt?'Já tenho um site (−15%)':'I already have a website (−15%)');
     $('bdsum').innerHTML=items.map(function(x){return '<li>'+x+'</li>';}).join('');
     var tot=total();countTo(tot);
     var est=cur()+fmt(tot[0])+'–'+fmt(tot[1]);
-    var msg=pt?('Olá, KYNEX! Montei meu site no simulador:\n\n• '+items.join('\n• ')+'\n\nEstimativa: '+est+'\n\nPodemos conversar?')
-              :('Hi KYNEX! I built my site in your estimator:\n\n• '+items.join('\n• ')+'\n\nEstimate: '+est+'\n\nCan we talk?');
+    var site=st.have?(pt?'\n\nMeu site atual: ':'\n\nMy current site: '):'';
+    var msg=pt?('Olá, KYNEX! Montei meu site no simulador:\n\n• '+items.join('\n• ')+'\n\nEstimativa: '+est+site+'\n\nPodemos conversar?')
+              :('Hi KYNEX! I built my site in your estimator:\n\n• '+items.join('\n• ')+'\n\nEstimate: '+est+site+'\n\nCan we talk?');
     $('bdsend').href='https://wa.me/13682991794?text='+encodeURIComponent(msg);
   }
   $('bdtypes').addEventListener('click',function(e){var b=e.target.closest('.bd-type');if(b){st.type=b.dataset.t;render();}});
   $('bdchips').addEventListener('click',function(e){var b=e.target.closest('.bd-chip');if(!b)return;var id=b.dataset.e,ex=X(id),on=!st.ex[id];if(on&&ex.grp)EXTRAS.forEach(function(o){if(o.grp===ex.grp)st.ex[o.id]=false;});st.ex[id]=on;render();});
+  $('bdhave').addEventListener('click',function(){st.have=!st.have;render();});
   $('bdpgPlus').addEventListener('click',function(){if(st.pages<8){st.pages++;render();}});
   $('bdpgMinus').addEventListener('click',function(){if(st.pages>0){st.pages--;render();}});
   new MutationObserver(function(){shown=null;build();render();}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
