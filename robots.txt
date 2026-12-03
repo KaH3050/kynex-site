@@ -1,0 +1,5 @@
+# Quando tiver domínio próprio, trocar o endereço do sitemap.
+User-agent: *
+Allow: /
+
+Sitemap: https://kynex.kynex-sites.workers.dev/sitemap.xml
